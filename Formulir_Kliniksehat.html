@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formulir Klinik Sehat</title>
+</head>
+<body>
+  <h2>Formulir Pendaftaran Pasien Klinik Sehat</h2>
+
+  <form action="Formulir_Kliniksehat.html" method="get">
+
+    <label for="nama">Nama Pasien:</label>
+    <input type="text" id="nama" name="nama" value="Nama Pasien" />
+    <br /><br />
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" />
+    <br /><br />
+
+    <label>Jenis Kelamin:</label><br />
+    <input type="radio" id="lk" name="jenis_kelamin" value="laki-laki" />
+    <label for="lk">Laki-laki</label>
+
+    <input type="radio" id="pr" name="jenis_kelamin" value="perempuan" checked />
+    <label for="pr">Perempuan</label>
+    <br /><br />
+
+    <label for="poli">Poli Tujuan:</label>
+    <select id="poli" name="poli_tujuan">
+      <option value="Poli Umum">Poli Umum</option>
+      <option value="Poli Gigi">Poli Gigi</option>
+      <option value="Poli Anak">Poli Anak</option>
+      <option value="Poli Kandungan">Poli Kandungan</option>
+    </select>
+    <br /><br />
+
+    <label for="keluhan">Keluhan:</label><br />
+    <textarea id="keluhan" name="keluhan" rows="5" cols="25">Tuliskan keluhan Anda di sini</textarea>
+    <br /><br />
+
+    <input type="submit" value="Daftar Sekarang!" />
+  </form>
+</body>
+</html>
